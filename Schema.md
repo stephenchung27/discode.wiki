@@ -1,6 +1,7 @@
 # Database Schema
 
 ## `Users`
+
 | column name         | data type | details                   |
 |:--------------------|:---------:|:--------------------------|
 | `id`                | integer   | not null, primary key     |
@@ -14,6 +15,7 @@
   
 ## `ServerMemberships`
 Joins table between members and servers.
+
 | column name          | data type | details                        |
 |:---------------------|:---------:|:-------------------------------|
 | `id`                 | integer   | not null, primary key          |
