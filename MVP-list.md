@@ -14,6 +14,8 @@ Discode, a Discord clone, is a chat application that allows users to message eac
 + Logged in users can create servers
 + Logged in users can send invites to other users
 + Logged in users can become members of servers
++ The admin must give a name to the server
++ The admin can use an image as the server's avatar
 
 ### 4. Channels
 + The admin of a server can create channels
