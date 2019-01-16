@@ -14,6 +14,7 @@
 | `updated_at`        | datetime  | not null                  |
   
 ## `ServerMemberships`
+
 Joins table between members and servers.
 
 | column name          | data type | details                        |
@@ -29,6 +30,7 @@ Joins table between members and servers.
 + index on `[member_id, server_id] unique: true`
   
 ## `Servers`
+
 | column name          | data type | details                        |
 |:---------------------|:---------:|:-------------------------------|
 | `id`                 | integer   | not null, primary key          |
@@ -41,6 +43,7 @@ Joins table between members and servers.
 + `admin_id` references `Users` 
 
 ## `ChatChannels`
+
 | column name    | data type | details               |
 |:---------------|:----------|:----------------------|
 | `id`           | integer   | not null, primary key |
@@ -52,7 +55,9 @@ Joins table between members and servers.
 + `server_id` references `Servers`
 
 ## `ChannelMessages`
+
 Messages inside channels.
+
 | column name  | data type | details               |
 |:-------------|:----------|:----------------------|
 | `id`         | integer   | not null, primary key |
@@ -66,7 +71,9 @@ Messages inside channels.
 +`channel_id` references `ChatChannels`
 
 ## `DirectMessages`
+
 Messages between two people.
+
 | column name  | data type | details               |
 |:-------------|:----------|:----------------------|
 |`id`          | integer   | not null, primary key |
@@ -81,6 +88,7 @@ Messages between two people.
 # Bonus Stage
 
 ## `VoiceChannels`
+
 | column name          | data type | details               |
 |:---------------------|:----------|:----------------------|
 |`id`                  | integer   | not null, primary key |
@@ -92,6 +100,7 @@ Messages between two people.
 + `server_id` references `Servers`
 
 ## `Friends`
+
 | column name  | data type | details               |
 |:-------------|:----------|:----------------------|
 | `id`         | integer   | not null, primary key |
@@ -104,7 +113,9 @@ Messages between two people.
 + `friend_id` references `Users`
 
 ## `Roles`
+
 Join table of roles of members of servers
+
 | column name | data type | details |
 |:-|:-|:-|
 |`id`|integer|not null, primary key|
@@ -118,6 +129,7 @@ Join table of roles of members of servers
 + `server_id` references `Servers`
 
 ## `Reactions`
+
 | column name | data type | details |
 |:-|:-|:-|
 |`id`|integer|not null, primary key|
