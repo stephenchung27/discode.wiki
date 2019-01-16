@@ -79,24 +79,24 @@ Messages between two people.
 # Bonus Stage
 
 ## `VoiceChannels`
-| column name | data type | details |
-|:-|:-|:-|
-|`id`|integer|not null, primary key|
-|`channel_name`|string|not null|
-|`server_id`|integer|not null|
-| `created_at`         | datetime  | not null                       |
-| `updated_at`         | datetime  | not null                       |
+| column name          | data type | details               |
+|:---------------------|:----------|:----------------------|
+|`id`                  | integer   | not null, primary key |
+|`channel_name`        | string    | not null              |
+|`server_id`           | integer   | not null              |
+| `created_at`         | datetime  | not null              |
+| `updated_at`         | datetime  | not null              |
 
 + `server_id` references `Servers`
 
 ## `Friends`
-| column name | data type | details |
-|:-|:-|:-|
-|`id`|integer|not null, primary key|
-|`user_id`|integer|not null|
-|`friend_id`|integer|not null|
-| `created_at`         | datetime  | not null                       |
-| `updated_at`         | datetime  | not null                       |
+| column name  | data type | details               |
+|:-------------|:----------|:----------------------|
+| `id`         | integer   | not null, primary key |
+| `user_id`    | integer   | not null              |
+| `friend_id`  | integer   | not null              |
+| `created_at` | datetime  | not null              |
+| `updated_at` | datetime  | not null              |
 
 + `user_id` references `Users`
 + `friend_id` references `Users`
