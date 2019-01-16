@@ -1,6 +1,6 @@
 Welcome to the Discode wiki!
 
-# Discode Design Blueprint
+# Discode Blueprint
 
 [Discode Live]()
 
