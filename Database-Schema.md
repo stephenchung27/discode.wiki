@@ -35,7 +35,7 @@ Joins table between members and servers.
 |:---------------------|:---------:|:-------------------------------|
 | `id`                 | integer   | not null, primary key          |
 | `admin_id`           | integer   | not null, foreign key          |
-| `server_name`        | integer   | not null, indexed              |             
+| `server_name`        | string    | not null, indexed              |             
 | `image_url`          | string    | optional                       |
 | `created_at`         | datetime  | not null                       |
 | `updated_at`         | datetime  | not null                       |
