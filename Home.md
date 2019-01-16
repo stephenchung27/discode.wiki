@@ -1,5 +1,3 @@
-Welcome to the Discode wiki!
-
 # Discode Blueprint
 
 [Discode Live]()
