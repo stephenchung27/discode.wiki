@@ -5,7 +5,7 @@ Welcome to the Discode wiki!
 [Discode Live]()
 
 + [MVP list](MVP-list)
-+ [Schema](schema)
++ [Database Schema](Schema)
 + [Sample State](sample-state)
 + [Frontend routes and components](frontend-routes)
 + [Backend routes](backend-routes)
