@@ -5,7 +5,8 @@
       20: {
         id: 20,
         server_name: "App Academy",
-        image_url: "/assets/images/aA-logo.svg"
+        image_url: "/assets/images/aA-logo.svg",
+        server_channel_ids: [419, 1893]
       },
       460: {
         id: 460,
@@ -17,7 +18,8 @@
       419: {
         id: 419,
         channel_name: "2018-11-26-ny",
-        server_id: 20
+        server_id: 20,
+        channel_message_ids: [27871, 27872]
       },
       1893: {
         id: 1893,
@@ -42,11 +44,13 @@
     users: {
       391: {
         id: 391,
-        name: "Stephen"
+        name: "Stephen",
+        authored_messages: [27871]
       },
       43: {
-         id: 43,
-         name: "Claire"
+        id: 43,
+        name: "Claire",
+        authored_messages: [27872]
       }
     }
   },
