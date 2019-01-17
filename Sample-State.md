@@ -55,7 +55,7 @@
     }
   },
   ui: {
-    loading: true/false
+    loading: false
   },
   errors: {
     login: ["Invalid username/password combination"]
