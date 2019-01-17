@@ -5,7 +5,7 @@
 | column name         | data type | details                   |
 |:--------------------|:---------:|:--------------------------|
 | `id`                | integer   | not null, primary key     |
-| `username`          | string    | not null, indexed         |
+| `alias`             | string    | not null, indexed         |
 | `salt`              | integer   | not null, indexed         |
 | `email`             | string    | not null, indexed, unique |         
 | `password_digest`   | string    | not null                  |
@@ -14,7 +14,7 @@
 | `created_at`        | datetime  | not null                  |
 | `updated_at`        | datetime  | not null                  |
   
-+ index on `[username, salt]`
++ index on `[alias, salt]`
 
 ## `ServerMemberships`
 
@@ -25,6 +25,7 @@ Joins table between members and servers.
 | `id`                 | integer   | not null, primary key          |
 | `member_id`          | integer   | not null, foreign key          |
 | `server_id`          | integer   | not null, foreign key          |
+| `notifications`      | integer   | optional                       |
 | `created_at`         | datetime  | not null                       |
 | `updated_at`         | datetime  | not null                       |
 
