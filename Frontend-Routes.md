@@ -11,7 +11,7 @@ Discode's components are organized as follows:
 * Root
   * App
     * Servers
-      * Server Bar
+    * Channel/Direct Messages Bar
     * Channels/Friends
       * User Info/Menu
     * Messages
