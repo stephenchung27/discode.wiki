@@ -27,15 +27,20 @@ The following routes, defined in `App`, will render components.
 * /channels/@me
   * DirectMessagesIndex
 * /channels/@me/:userId
+  * ServerIndex
+    * ServerItem
   * DirectMessagesIndex
     * UserSearchForm
-    * DirectMessage
-      * Message
+    * DirectMessageIndex
+      * MessageItem
       * MessageForm
 * /channels/:serverId/:channelId
+  * ServerIndex
+    * ServerItem
   * ChannelIndex
-    * Channel
-      * Message
+    * ChannelItem
+    * ChannelMessageIndex
+      * MessageItem
       * MessageForm
 
 **Modals:**
